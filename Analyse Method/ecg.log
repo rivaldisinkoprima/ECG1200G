@@ -1,0 +1,16 @@
+[2025-07-15 09:06:19] Daftar Port Serial:
+1. COM1 - Communications Port (COM1)
+2. COM11 - Silicon Labs CP210x USB to UART Bridge (COM11)
+
+[2025-07-15 09:06:21] Informasi Port:
+Port         : COM11
+Description  : Silicon Labs CP210x USB to UART Bridge (COM11)
+Manufacturer : Silicon Labs
+Product      : None
+Serial Number: CCB2F957AE07EB11ABF64EF5BFDB7A69
+Vendor ID    : 4292
+Product ID   : 60000
+
+[2025-07-15 09:06:21] Terhubung ke COM11. Menunggu data...
+
+[2025-07-15 09:06:26] Menutup koneksi...
